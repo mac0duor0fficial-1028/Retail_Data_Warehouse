@@ -16,7 +16,8 @@ Designed as a **portfolio project**, it showcases **industry best practices** in
 
 The project follows a **multi-layered data architecture** to ensure scalability, maintainability, and performance:
 
-<img width="1345" height="751" alt="image" src="https://github.com/user-attachments/assets/f035c073-60b2-40c5-8b5c-5d80748f06f5" />
+![Retail Data Warehouse_Architecture](<docs/Screenshot 2026-12-22 123439.png>)
+
 
 
 ### **Layers**
